@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root { --c-canvas: #16181c; --c-surface: #22252b; --c-ink: #f2f1ee; --c-ink-soft: #a5a9b0; --c-accent: #55c0cb; --c-accent-ink: #07262c; --c-accent-deep: #55c0cb; --f-display: "Rubik", "Arial", system-ui, sans-serif; --f-text: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif; --h1k: 1; }
+:root { --c-canvas: #0b0b0c; --c-surface: #141415; --c-ink: #f2f1ee; --c-ink-soft: #a5a9b0; --c-accent: #55c0cb; --c-accent-ink: #07262c; --c-accent-deep: #55c0cb; --f-display: "Rubik", "Arial", system-ui, sans-serif; --f-text: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif; --h1k: 1; }
 </style>
 <link rel="stylesheet" href="style-lite.css">
 <meta name="robots" content="noindex"><style>
@@ -25,7 +25,11 @@
 .demo-photos figcaption {padding:.6rem 0 0}
 @media(max-width:680px){.demo-photos {grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style><link rel="stylesheet" href="navigation.css">
-</head>
+<style>
+@media(max-width: 760px) {
+  .s-hero__img { animation: none; }
+  .s-hero__img img { display: block; }
+}</style></head>
 <body class="s-lite" id="top">
 <header class="s-bar" data-s-bar>
   <a class="s-bar__brand" href="#top"><i aria-hidden="true"></i>Моторный пост</a>
